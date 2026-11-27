@@ -1,6 +1,6 @@
 # Ex. 3(a-c) Virtualization : Installation And Configuration of Oracle Virtual box & Kali Linux, and execution of basic Linux commands
-# NAME : BHARANI KUMAR S
-# REG.NO :212224230035
+# NAME : Shreyas Raj R
+# REG.NO :212225220095
 ## AIM:
 To install Oracle VM VirtualBox, a free and open-source hosted hypervisor, on a computer system,enabling the creation and management of virtual machines for running multiple operating systems on a single host machine
 
